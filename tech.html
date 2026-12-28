@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>技術應用彙整｜素嶼 SÙ YǓ 期末實作加分頁</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    body {
+      font-family: "Inter", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+      background-color: #F6F3EE;
+      color: #2B2622;
+    }
+  </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col">
+  <header class="sticky top-0 z-40 bg-[#F6F3EE]/90 backdrop-blur-md border-b border-[#E4DDD3]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-2.5">
+        <span class="w-8 h-8 rounded-full bg-[#3B332D] text-[#F6F3EE] flex items-center justify-center text-xs font-semibold">素</span>
+        <span class="font-semibold tracking-[0.16em] text-sm sm:text-base">素嶼 SÙ YǓ · 技術彙整頁</span>
+      </a>
+      <a href="index.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#3B332D] text-white text-xs sm:text-sm font-medium hover:bg-[#52463D] transition-colors">
+        <i data-lucide="arrow-left" class="w-4 h-4"></i>
+        <span>返回主網站</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-6xl mx-auto w-full px-4 sm:px-6 py-12 sm:py-16">
+    <div class="mb-10 pb-6 border-b border-[#DFD7CD]">
+      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#9C836B]/15 text-[#7A634D] text-xs font-semibold mb-3">
+        <i data-lucide="award" class="w-3.5 h-3.5"></i>
+        期末實作加分項 · 獨立彙整網頁
+      </span>
+      <h1 class="text-2xl sm:text-3xl font-semibold">特殊技術與目標網頁應用位置對照</h1>
+      <p class="text-sm text-[#6E655E] mt-2">
+        本頁獨立彙整「素嶼 SÙ YǓ」服裝展示網站所使用的 8 項前端技術，點擊右側連結即可直接跳轉至 <code class="px-1.5 py-0.5 rounded bg-[#EAE2D7]">index.html</code> 的實際應用位置。
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+      <article class="bg-white rounded-2xl p-6 border border-[#E4DDD3] shadow-sm flex flex-col justify-between gap-4">
+        <div>
+          <h2 class="font-semibold text-base mb-2">1. 響應式網格與彈性排版（CSS Grid / Flexbox + RWD）</h2>
+          <p class="text-sm text-[#5C534C] leading-relaxed">利用 Tailwind CSS 斷點（手機 1 欄、平板 2 欄、桌機 3 欄），確保各種螢幕尺寸皆有清晰瀏覽比例且無水平捲軸。</p>
+        </div>
+        <div class="pt-3 border-t border-[#F0EAE2] flex items-center justify-between gap-2">
+          <span class="text-xs text-[#8A8077]">目標：index.html#collection</span>
+          <a href="index.html#collection" class="inline-flex items-center gap-1 px-3.5 py-1.5 rounded-full bg-[#F4EFE8] hover:bg-[#3B332D] hover:text-white text-[#3B332D] text-xs font-medium transition-colors">前往位置 <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i></a>
+        </div>
+      </article>
+
+      <article class="bg-white rounded-2xl p-6 border border-[#E4DDD3] shadow-sm flex flex-col justify-between gap-4">
+        <div>
+          <h2 class="font-semibold text-base mb-2">2. 毛玻璃固定導覽列與捲動狀態偵測</h2>
+          <p class="text-sm text-[#5C534C] leading-relaxed">結合 CSS <code class="bg-[#F2ECE4] px-1 rounded">backdrop-filter: blur()</code> 與 JS scroll 監聽，捲動時自動加深背景透明度並加上柔和陰影。</p>
+        </div>
+        <div class="pt-3 border-t border-[#F0EAE2] flex items-center justify-between gap-2">
+          <span class="text-xs text-[#8A8077]">目標：index.html#site-header</span>
+          <a href="index.html#site-header" class="inline-flex items-center gap-1 px-3.5 py-1.5 rounded-full bg-[#F4EFE8] hover:bg-[#3B332D] hover:text-white text-[#3B332D] text-xs font-medium transition-colors">前往位置 <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i></a>
+        </div>
+      </article>
+
+      <article class="bg-white rounded-2xl p-6 border border-[#E4DDD3] shadow-sm flex flex-col justify-between gap-4">
+        <div>
+          <h2 class="font-semibold text-base mb-2">3. 多條件即時篩選、關鍵字搜尋與排序</h2>
+          <p class="text-sm text-[#5C534C] leading-relaxed">運用 <code class="bg-[#F2ECE4] px-1 rounded">Array.filter()</code> 與 <code class="bg-[#F2ECE4] px-1 rounded">Array.sort()</code> 整合分類標籤、關鍵字比對（品名／材質／簡介）與價格排序。</p>
+        </div>
+        <div class="pt-3 border-t border-[#F0EAE2] flex items-center justify-between gap-2">
+          <span class="text-xs text-[#8A8077]">目標：index.html#collection-controls</span>
+          <a href="index.html#collection-controls" class="inline-flex items-center gap-1 px-3.5 py-1.5 rounded-full bg-[#F4EFE8] hover:bg-[#3B332D] hover:text-white text-[#3B332D] text-xs font-medium transition-colors">前往位置 <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i></a>
+        </div>
+      </article>
+
+      <article class="bg-white rounded-2xl p-6 border border-[#E4DDD3] shadow-sm flex flex-col justify-between gap-4">
+        <div>
+          <h2 class="font-semibold text-base mb-2">4. 互動式商品詳細介紹 Modal 與色票切換</h2>
+          <p class="text-sm text-[#5C534C] leading-relaxed">點擊商品卡片動態注入材質、尺寸、保養建議與色票選擇器，並支援點擊背景遮罩或按下 Esc 鍵關閉。</p>
+        </div>
+        <div class="pt-3 border-t border-[#F0EAE2] flex items-center justify-between gap-2">
+          <span class="text-xs text-[#8A8077]">目標：index.html#product-grid</span>
+          <a href="index.html#product-grid" class="inline-flex items-center gap-1 px-3.5 py-1.5 rounded-full bg-[#F4EFE8] hover:bg-[#3B332D] hover:text-white text-[#3B332D] text-xs font-medium transition-colors">前往位置 <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i></a>
+        </div>
+      </article>
+
+      <article class="bg-white rounded-2xl p-6 border border-[#E4DDD3] shadow-sm flex flex-col justify-between gap-4">
+        <div>
+          <h2 class="font-semibold text-base mb-2">5. 願望清單狀態同步與 localStorage 持久化</h2>
+          <p class="text-sm text-[#5C534C] leading-relaxed">使用 <code class="bg-[#F2ECE4] px-1 rounded">Set</code> 管理收藏 ID 並儲存於瀏覽器本機，讓徽章數字、商品愛心與滑出抽屜即時同步。</p>
+        </div>
+        <div class="pt-3 border-t border-[#F0EAE2] flex items-center justify-between gap-2">
+          <span class="text-xs text-[#8A8077]">目標：index.html#wishlist-trigger</span>
+          <a href="index.html#wishlist-trigger" class="inline-flex items-center gap-1 px-3.5 py-1.5 rounded-full bg-[#F4EFE8] hover:bg-[#3B332D] hover:text-white text-[#3B332D] text-xs font-medium transition-colors">前往位置 <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i></a>
+        </div>
+      </article>
+
+      <article class="bg-white rounded-2xl p-6 border border-[#E4DDD3] shadow-sm flex flex-col justify-between gap-4">
+        <div>
+          <h2 class="font-semibold text-base mb-2">6. 捲動進場動態效果（IntersectionObserver）</h2>
+          <p class="text-sm text-[#5C534C] leading-relaxed">使用原生 <code class="bg-[#F2ECE4] px-1 rounded">IntersectionObserver</code> 偵測元素進入可視範圍，觸發流暢的淡入上移轉場。</p>
+        </div>
+        <div class="pt-3 border-t border-[#F0EAE2] flex items-center justify-between gap-2">
+          <span class="text-xs text-[#8A8077]">目標：index.html#about</span>
+          <a href="index.html#about" class="inline-flex items-center gap-1 px-3.5 py-1.5 rounded-full bg-[#F4EFE8] hover:bg-[#3B332D] hover:text-white text-[#3B332D] text-xs font-medium transition-colors">前往位置 <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i></a>
+        </div>
+      </article>
+
+      <article class="bg-white rounded-2xl p-6 border border-[#E4DDD3] shadow-sm flex flex-col justify-between gap-4">
+        <div>
+          <h2 class="font-semibold text-base mb-2">7. 全版視覺首頁與平滑錨點導覽</h2>
+          <p class="text-sm text-[#5C534C] leading-relaxed">透過 <code class="bg-[#F2ECE4] px-1 rounded">object-cover</code> 與漸層遮罩確保跨螢幕裁切與文字可讀性，配合平滑捲動導覽至各區塊。</p>
+        </div>
+        <div class="pt-3 border-t border-[#F0EAE2] flex items-center justify-between gap-2">
+          <span class="text-xs text-[#8A8077]">目標：index.html#hero</span>
+          <a href="index.html#hero" class="inline-flex items-center gap-1 px-3.5 py-1.5 rounded-full bg-[#F4EFE8] hover:bg-[#3B332D] hover:text-white text-[#3B332D] text-xs font-medium transition-colors">前往位置 <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i></a>
+        </div>
+      </article>
+
+      <article class="bg-white rounded-2xl p-6 border border-[#E4DDD3] shadow-sm flex flex-col justify-between gap-4">
+        <div>
+          <h2 class="font-semibold text-base mb-2">8. 前端表單驗證與輕量 Toast 通知系統</h2>
+          <p class="text-sm text-[#5C534C] leading-relaxed">自訂正則表達式驗證信箱格式，操作完成後以底部浮動 Toast 提示，取代中斷瀏覽的原生彈窗。</p>
+        </div>
+        <div class="pt-3 border-t border-[#F0EAE2] flex items-center justify-between gap-2">
+          <span class="text-xs text-[#8A8077]">目標：index.html#contact</span>
+          <a href="index.html#contact" class="inline-flex items-center gap-1 px-3.5 py-1.5 rounded-full bg-[#F4EFE8] hover:bg-[#3B332D] hover:text-white text-[#3B332D] text-xs font-medium transition-colors">前往位置 <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i></a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="bg-[#2B2622] text-[#D8CFC6] py-6 px-4 text-center text-xs">
+    © 2026 素嶼 SÙ YǓ · 期末網頁實作加分彙整頁面
+  </footer>
+
+  <script>
+    if (window.lucide) lucide.createIcons();
+  </script>
+</body>
+</html>
